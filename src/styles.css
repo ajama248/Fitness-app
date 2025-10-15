@@ -1,0 +1,793 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Transparent black background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Above all other content */
+  border-style: solid;
+}
+
+.modal-content {
+  background: white;
+  border-style: solid;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/********************************* search ***************************/
+.search-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 15px;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 500px;
+  margin-right: 8px;
+}
+
+.search-field {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 15px;
+  font-size: 15px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.dropdown {
+  padding: 10px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 15px;
+}
+
+.search-button {
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  width: 15px;
+  height: 20px;
+}
+
+.search-button:hover {
+  background-color: gray;
+}
+.food-image {
+  width: 100%;
+  height: auto;
+}
+.food {
+  display: inline-block;
+  width: 130px;
+  text-align: center;
+  margin: 15px;
+  vertical-align: top;
+}
+
+/****************************** welcome ******************************/
+
+.greating-message {
+  margin-top: -50;
+  margin-bottom: 10;
+  margin-left: 5;
+  margin-right: 5;
+}
+
+.backt-to-search button {
+  width: 15%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  cursor: pointer;
+  margin-right: 15px;
+  margin-top: 5px;
+  float: right;
+}
+.add-food button {
+  width: 25%;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  cursor: pointer;
+  margin-right: 15px;
+  margin-top: 12px;
+}
+/*Container for layout*/
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  flex-direction: column; /* Horizontal alignment for buttons */
+  gap: 5px;
+}
+
+/*Button elements inside container*/
+.auth-buttons button {
+  width: 200px;
+  height: 50px;
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer; /* Change cursor to pointer */
+  transition: background-color 0.3s ease;
+}
+
+/*Container for layout*/
+.sign-up-buttons {
+  display: flex;
+  align-items: center;
+  flex-direction: column; /* Horizontal alignment for buttons */
+  gap: 5px; /* Add space between buttons */
+}
+
+/*Button elements inside container*/
+.sign-up-buttons button {
+  width: 200px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  text-align: ce;
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer; /* Change cursor to pointer */
+  transition: background-color 0.3s ease;
+}
+
+/*Container for layout*/
+.sign-in-buttons {
+  display: flex;
+  align-items: center;
+  flex-direction: row; /* Verticall alignment for buttons */
+  gap: 5px; /* Add space between buttons */
+}
+
+.sign-in-buttons button {
+  width: 200px;
+  height: 50px;
+  border-style: solid;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Centering container */
+.welcome-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full height */
+  text-align: center;
+  overflow: hidden;
+}
+
+/************************************ Create **********************************/
+/* Header section */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  text-align: center; /* Ensures header text is center-aligned */
+}
+
+.text {
+  color: #000; /* Text color */
+  font-size: 48px;
+  font-weight: 700; /* Valid font weight */
+}
+
+.boundary {
+  width: 60px;
+  height: 7px;
+  background: #000; /* Boundary color */
+  border-radius: 9px;
+}
+
+/* Input section */
+.inputs {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.input {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  width: 100%;
+  max-width: 480px;
+  height: 60px;
+  border-radius: 6px;
+  background: #f2f2f2;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.input img {
+  margin-right: 15px;
+  width: 24px;
+  height: 24px;
+}
+
+.input input {
+  flex: 1; /* Make the input take up remaining space */
+  height: 100%;
+  background: transparent;
+  border: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.input input::placeholder {
+  color: #999;
+}
+
+/* Error message styling */
+.error {
+  color: red; /* Error message text color */
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Submit buttons container */
+.submit_container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.submit {
+  padding: 10px 20px;
+  background: #000; /* Submit button background color */
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.submit:hover {
+  background-color: #333; /* Hover effect with a slightly lighter black */
+}
+
+.brodie {
+  text-align: center;
+  padding-top: 40px;
+  font-size: 50px;
+}
+
+/************************************ Log in **********************************/
+.login {
+  display: flex;
+  flex-direction: column; /* Stack all child elements vertically */
+  align-items: center; /* Center align the content horizontally */
+  gap: 5px; /* Add space between sections */
+}
+
+.input-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400%; /* Full width for inputs */
+  max-width: 400px; /* Limit the max width of input fields */
+}
+/*------------------------------------------ History ------------------------------------------*/
+
+.history-container {
+  height: 490;
+  width: 800;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.history-container:hover {
+  overflow: auto;
+}
+
+.log {
+  border-style: solid;
+  background-color: white;
+}
+
+.log th {
+  padding: 15px;
+  text-align: left;
+  background-color: #000000;
+  color: white;
+}
+/*color every other row*/
+.log tr:nth-child(even) {
+  background-color: #eae8e8;
+}
+
+.log td {
+  text-align: right;
+}
+
+.mealtype {
+  color: white;
+  background-color: black;
+}
+
+.row {
+  display: flex;
+}
+
+.col {
+  flex: 50;
+}
+
+.nutritionCard1 {
+  border: 2px solid #000000;
+  border-radius: 20px;
+  padding: 15px;
+  width: 300px;
+  height: 630px;
+  margin-top: 20px;
+  background-color: white;
+}
+
+.nutritionCard2 {
+  border: 2px solid #000000;
+  border-radius: 20px;
+  padding: 15px;
+  width: 300px;
+  height: 450px;
+  margin-top: 20px;
+  background-color: white;
+}
+
+.nutritionCard2:hover {
+  overflow: auto;
+}
+
+.bold-divider {
+  border-style: solid;
+  border-width: 4px;
+}
+
+.regular-divider {
+  border-style: solid;
+  border-width: 2px;
+}
+.thin-divider {
+  border-style: solid;
+  border-width: 1px;
+}
+
+.nutritionRemove {
+  float: right;
+}
+.customHeader {
+  margin-top: 1;
+  margin-bottom: 1;
+  text-align: left;
+  font-size: 25px;
+  font-weight: bold;
+}
+.paragraphDistance1 {
+  margin-bottom: 1;
+  text-align: left;
+}
+.paragraphDistance2 {
+  margin-left: 10;
+  margin-bottom: 1;
+  text-align: left;
+}
+.paragraphDistance3 {
+  margin-top: 1;
+  margin-bottom: 1;
+  text-align: right;
+}
+.valuesOnRight {
+  float: right;
+}
+
+/*------------------------------------------ SEARCH ------------------------------------------*/
+
+.res-container {
+  height: 400;
+  width: 530;
+  overflow: auto;
+}
+
+.res-divider {
+  border-style: solid;
+  border-width: 0.01px;
+  width: 500;
+}
+
+.res-description {
+  font-size: 10;
+  margin: 0;
+}
+
+.pointer-search {
+  cursor: pointer;
+  width: 500;
+  margin-top: 1;
+}
+
+.pointer-search:hover {
+  background-color: grey;
+}
+
+.res-addButton {
+  float: right;
+  color: white;
+  background-color: #000000;
+}
+
+.res-error-message {
+  color: red;
+}
+
+/*Modal for adding food item*/
+
+.modal-overlay-add {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.073); /* Transparent black background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Above all other content */
+  border-style: solid;
+}
+
+.modal-content-add {
+  background: white;
+  border-style: solid;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.add-SaveAndCancel {
+  float: right;
+}
+
+/*------------------------------------------ Details in search ------------------------------------------*/
+
+.res-details-container {
+  height: 420;
+  width: 360;
+  background-color: white;
+  margin-left: 20;
+  border-style: solid;
+  overflow: auto;
+}
+
+.detailsRemoveButton {
+  float: right;
+}
+
+.img-detail {
+  margin: auto;
+  display: block;
+  width: 200;
+}
+
+/*------------------------------------------ food sidebar ------------------------------------------*/
+
+.sidebar-container {
+  height: 410;
+  width: 330;
+  border-style: solid;
+  margin-right: 20;
+  overflow: hidden;
+  transition: width 0.4s ease;
+}
+
+.hidden {
+  width: 0;
+}
+
+.sidebar-container:hover {
+  overflow: auto;
+}
+
+.sidebar-food {
+  font-size: small;
+  list-style-position: inside;
+}
+
+.link-button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: rgb(0, 77, 153);
+  text-decoration: underline;
+}
+
+/*------------------------------------------ Attribution image ------------------------------------------*/
+
+.imgBottomRight {
+  position: fixed;
+  bottom: 8px;
+  right: 16px;
+}
+
+/*------------------------------------------ NAVBAR ------------------------------------------*/
+.nav {
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 0 1rem;
+}
+
+/* For the <a tags */
+.nav a {
+  color: white;
+  text-decoration: none;
+  pointer-events: auto !important;
+}
+
+/* For the <ul tags */
+.nav ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+/*------------------------------------------ NAVBAR ------------------------------------------*/
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Make the height of html and body 100% */
+  background-color: #f7f7f7; /* The background color to cover the entire page */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Styles for the main body container */
+.body {
+  height: 100%; /* Inherits 100% height from html/body */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* Stack items vertically */
+  text-align: center; /* Center text in the body */
+}
+
+/* Main container */
+.container {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Optional: Add a shadow for a card effect */
+  max-width: 500px;
+  width: 90%; /* Responsive width */
+}
+
+/********************************* Profile ***************************/
+.profile-form {
+  margin-left: 36%;
+}
+
+.profile-Pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 30%;
+  object-fit: cover;
+  margin-bottom: 25px;
+  padding-top: 25px;
+  margin-left: 25px;
+}
+
+.profile-container button {
+  width: 20%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  color: black;
+  cursor: pointer;
+  margin-right: 15px;
+  margin-top: 14px;
+}
+
+.profilebuttonBack {
+  float: right;
+  width: 20%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  color: black;
+  cursor: pointer;
+  margin-right: 15px;
+  margin-top: 14px;
+}
+
+.set-goals-button button {
+  width: 20%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  color: black;
+  cursor: pointer;
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #f0f0f0;
+}
+
+.set-goals-button {
+  margin-right: 860px;
+}
+
+/*************************************** Dashboard/Progress bar/circle ************************************/
+.dashboard-title {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 15%; /*50 is middle from top and bottom*/
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+}
+
+.dashboard-buttons {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 5px;
+  position: fixed;
+  top: 90%; /*50 is middle from top and bottom*/
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/*Button elements inside container*/
+.dashboard-buttons button {
+  width: 300px;
+  height: 50px;
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer; /* Change cursor to pointer */
+  transition: background-color 0.3s ease;
+}
+
+.progress-circle {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 120px;
+}
+
+.progress-bar-protein {
+  position: absolute;
+  top: 70%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 100px;
+}
+
+.progress-bar-protein-color {
+  background-color: #9b51e0;
+}
+
+.progress-bar-carb {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 100px;
+}
+
+.progress-bar-carb-color {
+  background-color: #4a90e2;
+  width: 10%;
+}
+
+.progress-bar-fat {
+  position: absolute;
+  top: 70%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 100px;
+}
+
+.progress-bar-fat-color {
+  background-color: #f5c242;
+  width: 10%;
+}
+
+.background-picture {
+  background-image: url("./images/copyright_free_background.png");
+  background-color: rgb(233, 222, 207);
+  width: 100vw;
+  background-size: cover;
+  margin: auto;
+  box-sizing: border-box;
+  height: 130vh;
+  overflow: hidden;
+}
+
+.scrollable {
+  transform: scale(0.8); /* Scales down to 80% */
+  transform-origin: top; /* Adjusts the origin point of the scaling */
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    /*border-style: solid;*/
+    margin: 0;
+    flex-direction: row;
+  }
+}
+
+.loading-circle {
+  position: absolute;
+  top: 46%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+}
